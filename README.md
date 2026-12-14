@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <code>status: setting up</code> &nbsp;.&nbsp; <code>0 cohorts</code> &nbsp;.&nbsp; <a href="https://github.com/indicaindependent/vcc"><code>VCC hub</code></a> &nbsp;.&nbsp; <code>VCC on discord</code>
+  <code>status: setting up</code> &nbsp;.&nbsp; <a href="https://github.com/indicaindependent/vcc"><code>VCC hub</code></a> &nbsp;.&nbsp; <code>VCC on discord</code>
 </p>
 
 ## What a cohort is
